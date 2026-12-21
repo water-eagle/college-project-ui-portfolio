@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>장을수 | 신구대학교 컴퓨터소프트웨어과 포트폴리오</title>
+    <meta
+      name="description"
+      content="실제 사용자가 겪는 불편을 화면과 코드로 풀어내는 개발자 장을수의 포트폴리오입니다. OutSkhole UI 개선, Ecozone, 곁 프로젝트를 소개합니다."
+    />
+    <meta name="author" content="장을수" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">장</span>
+          <span class="brand-text">
+            <strong>장을수</strong>
+            <small>Frontend · Mobile</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          <span class="sr-only">메뉴 열기</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="#about">소개</a>
+          <a href="#case-study">Case Study</a>
+          <a href="#projects">프로젝트</a>
+          <a href="#skills">기술 스택</a>
+          <a href="#contact">연락</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="about">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">신구대학교 컴퓨터소프트웨어과 3학년 A반</p>
+            <h1>
+              사용자가 헤매지 않고<br />
+              핵심 행동을 마치게 만드는<br />
+              개발자 <em>장을수</em>
+            </h1>
+            <p class="hero-lead">
+              실제 사용자가 겪는 불편을 화면과 코드로 풀어내는 개발자
+              장을수입니다. 대학생 캠퍼스 커뮤니티(OutSkhole), 생활 밀착형
+              분리배출 가이드(Ecozone), 응급 골든타임 웹 서비스(곁) 등 웹·모바일
+              프로젝트를 기획부터 UI 개선, 프론트엔드·백엔드 연동까지 직접
+              경험했습니다. 특히 사용자가 헤매지 않고 핵심 행동을 바로 마칠 수
+              있는 직관적인 UI 흐름을 만드는 데 집중합니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#case-study">UI 개선 Case Study 보기</a>
+              <a class="btn btn-ghost" href="#projects">프로젝트 보기</a>
+            </div>
+            <div class="hero-links">
+              <a href="https://github.com/water-eagle" target="_blank" rel="noreferrer">
+                GitHub · water-eagle
+              </a>
+              <a href="mailto:elstyd0@g.shingu.ac.kr">elstyd0@g.shingu.ac.kr</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="프로필 요약">
+            <p class="hero-card-kicker">Profile</p>
+            <h2>장을수</h2>
+            <p class="hero-card-role">웹·모바일 UI를 설계하고 구현하는 개발자</p>
+            <dl>
+              <div>
+                <dt>소속</dt>
+                <dd>신구대학교 컴퓨터소프트웨어과 3학년 A반</dd>
+              </div>
+              <div>
+                <dt>관심</dt>
+                <dd>직관적인 UI 흐름, 캠퍼스·생활 밀착형 서비스</dd>
+              </div>
+              <div>
+                <dt>작업</dt>
+                <dd>기획, UI 개선, 프론트엔드·백엔드 연동</dd>
+              </div>
+            </dl>
+            <ul class="hero-pills">
+              <li>React Native</li>
+              <li>Expo</li>
+              <li>TypeScript</li>
+              <li>Figma</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section case-study" id="case-study">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Featured Case Study</p>
+            <h2>OutSkhole — 프로젝트 UI 개선</h2>
+            <p>
+              대학 이메일 인증 기반 크로스캠퍼스 커뮤니티 앱의 캠퍼스 Q&amp;A
+              흐름을, 탐색·답변·작성 세 화면에서 다시 정리했습니다.
+            </p>
+          </div>
+
+          <ol class="case-steps">
+            <li>
+              <span>01</span>
+              <div>
+                <h3>프로젝트 소개</h3>
+                <p>
+                  OutSkhole은 대학 이메일(<code>@~.ac.kr</code>) 인증을 바탕으로
+                  여러 캠퍼스의 학생이 질문하고, 답하고, 전공 서적을 거래할 수
+                  있는 크로스캠퍼스 커뮤니티 앱입니다. 클라이언트는 Expo와
+                  React Native, 서버는 Node.js, Express, MariaDB, JWT,
+                  Swagger로 구성했습니다.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3>문제 정의</h3>
+                <p>
+                  캠퍼스 Q&amp;A는 질문을 찾고, 상태를 파악하고, 바로 답하거나
+                  글을 쓰는 흐름이 핵심입니다. 검색과 분류가 흩어져 있으면
+                  원하는 질문에 닿기까지 단계가 늘어나고, 상세 화면에서 다음
+                  행동이 약하면 답변으로 이어지기 어렵습니다. 작성 화면에서
+                  입력 항목이 한꺼번에 보이면 글을 시작하기 전에 부담이
+                  커집니다.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3>개선 과정</h3>
+                <p>
+                  Figma에서 홈, 질문 상세, 질문 작성 세 화면을 다시
+                  설계했습니다. 홈은 검색과 카테고리로 탐색 단계를 줄이고,
+                  상세는 상태와 답변 CTA를 앞에 두며, 작성은 카테고리부터
+                  태그까지 순서대로 입력하게 바꿨습니다. 임시저장과 글자 수
+                  표시로 작성 중 이탈 부담도 낮췄습니다.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>04</span>
+              <div>
+                <h3>최종 UI</h3>
+                <p>
+                  아래 캡처는 Figma <strong>UI 개선안 캠퍼스 Q&amp;A</strong>의
+                  홈, 질문 상세, 질문 작성 화면입니다. 이미지를 누르면 크게
+                  확인할 수 있습니다.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <figure class="case-figure">
+            <button
+              class="lightbox-trigger"
+              type="button"
+              data-lightbox-open
+              aria-haspopup="dialog"
+            >
+              <img
+                src="./assets/outskhole-ui-redesign.png"
+                alt="OutSkhole 캠퍼스 Q&amp;A UI 개선안. 왼쪽부터 홈, 질문 상세, 질문 작성 화면"
+                width="1566"
+                height="1120"
+              />
+              <span class="lightbox-hint">클릭하여 확대</span>
+            </button>
+            <figcaption>
+              Figma UI 개선안 캠퍼스 Q&amp;A · 홈 / 질문 상세 / 질문 작성
+              <a
+                href="https://www.figma.com/design/zyqPnq9NE4C0ZEsrlAc8LY/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=1-331"
+                target="_blank"
+                rel="noreferrer"
+                >Figma 원본 보기</a
+              >
+            </figcaption>
+          </figure>
+
+          <div class="screen-points">
+            <article>
+              <p class="point-index">01 홈</p>
+              <h3>탐색 단계를 줄인 질문 목록</h3>
+              <p>
+                상단 검색창과 카테고리 칩(전공·수업·학교생활·진로), 카드형 질문
+                목록으로 원하는 질문을 더 짧은 흐름에서 찾도록 정리했습니다.
+              </p>
+            </article>
+            <article>
+              <p class="point-index">02 질문 상세</p>
+              <h3>상태와 답변 행동을 앞에 배치</h3>
+              <p>
+                상태 배지(답변 대기), 태그, 도움됨 버튼, 하단 고정 답변 CTA로
+                지금 해야 할 핵심 행동을 화면에서 바로 보이게 했습니다.
+              </p>
+            </article>
+            <article>
+              <p class="point-index">03 질문 작성</p>
+              <h3>순서대로 쓰는 작성 흐름</h3>
+              <p>
+                카테고리 → 제목 → 내용 → 태그 단계별 입력과 임시저장·글자 수
+                표시로 작성 부담을 낮췄습니다.
+              </p>
+            </article>
+          </div>
+
+          <div class="case-meta">
+            <div>
+              <h3>스택</h3>
+              <ul class="chip-row">
+                <li>Expo</li>
+                <li>React Native</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MariaDB</li>
+                <li>JWT</li>
+                <li>Swagger</li>
+                <li>Figma</li>
+              </ul>
+            </div>
+            <div class="case-links">
+              <a
+                class="btn btn-ghost"
+                href="https://github.com/ToBitCrew/out-skhole-client"
+                target="_blank"
+                rel="noreferrer"
+                >Client 저장소</a
+              >
+              <a
+                class="btn btn-ghost"
+                href="https://github.com/ToBitCrew/out-skhole-server"
+                target="_blank"
+                rel="noreferrer"
+                >Server 저장소</a
+              >
+              <a
+                class="btn btn-ghost"
+                href="https://www.figma.com/design/zyqPnq9NE4C0ZEsrlAc8LY/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=1-331"
+                target="_blank"
+                rel="noreferrer"
+                >Figma 원본</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Project Archive</p>
+            <h2>프로젝트 아카이브</h2>
+            <p>캠퍼스, 생활, 응급 상황에서 사용자가 바로 행동할 수 있게 만든 작업입니다.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <p class="project-kicker">Campus Community</p>
+              <h3>OutSkhole</h3>
+              <p>
+                대학 이메일(<code>@~.ac.kr</code>) 인증 기반 크로스캠퍼스
+                커뮤니티 및 전공 서적 거래 앱입니다. 캠퍼스 Q&amp;A UI 개선
+                내용은 위 Case Study에서 확인할 수 있습니다.
+              </p>
+              <ul class="chip-row">
+                <li>Expo</li>
+                <li>React Native</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MariaDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/ToBitCrew/out-skhole-client" target="_blank" rel="noreferrer">Client</a>
+                <a href="https://github.com/ToBitCrew/out-skhole-server" target="_blank" rel="noreferrer">Server</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <p class="project-kicker">Capstone · ToBitCrew</p>
+              <h3>Ecozone (에코존)</h3>
+              <p>
+                2인 캡스톤디자인 팀 프로젝트입니다. 팀장 장을수, 팀원
+                문준호로 진행했습니다. 강남구청·자원순환 종합포털 데이터를 앱에
+                내장해 지역별 분리배출과 배출 일정을 안내하는 모바일 앱입니다.
+              </p>
+              <ul class="chip-row">
+                <li>Expo</li>
+                <li>React Native</li>
+                <li>TypeScript</li>
+                <li>Kakao Map</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/ToBitCrew/ecozone" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <p class="project-kicker">Team Project · 국비학원</p>
+              <h3>곁 (Gyeot)</h3>
+              <p>
+                국비학원 팀 프로젝트입니다. 로그인 없이 바로 사용하는 응급 상황
+                골든타임 안내 웹 서비스입니다.
+              </p>
+              <ul class="chip-row">
+                <li>React (Vite)</li>
+                <li>Spring Boot (BFF)</li>
+                <li>Gemini API</li>
+                <li>공공데이터 API</li>
+                <li>Kakao Map API</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/soldesk7/gyeot" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Skills</p>
+            <h2>기술 스택</h2>
+            <p>프로젝트에서 직접 사용한 도구를 역할별로 정리했습니다.</p>
+          </div>
+
+          <div class="skill-grid">
+            <article>
+              <h3>Frontend &amp; Mobile</h3>
+              <ul class="chip-row">
+                <li>React</li>
+                <li>React Native</li>
+                <li>Expo</li>
+                <li>TypeScript</li>
+                <li>Vite</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Backend &amp; DB</h3>
+              <ul class="chip-row">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>Spring Boot</li>
+                <li>MariaDB</li>
+                <li>JWT</li>
+                <li>Swagger</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Design &amp; Tools</h3>
+              <ul class="chip-row">
+                <li>Figma</li>
+                <li>Git / GitHub</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>함께 이야기 나눠요</h2>
+          <p>프로젝트와 UI 개선 과정에 대해 편하게 연락 주세요.</p>
+        </div>
+        <ul class="footer-links">
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/water-eagle" target="_blank" rel="noreferrer">water-eagle</a>
+          </li>
+          <li>
+            <span>Email</span>
+            <a href="mailto:elstyd0@g.shingu.ac.kr">elstyd0@g.shingu.ac.kr</a>
+          </li>
+          <li>
+            <span>Figma</span>
+            <a
+              href="https://www.figma.com/design/zyqPnq9NE4C0ZEsrlAc8LY/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=1-331"
+              target="_blank"
+              rel="noreferrer"
+              >OutSkhole UI 개선안</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© 2026 장을수 · 신구대학교 컴퓨터소프트웨어과</p>
+      </div>
+    </footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+    >
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-panel">
+        <div class="lightbox-bar">
+          <p id="lightbox-title">OutSkhole UI 개선안 캠퍼스 Q&amp;A</p>
+          <button type="button" class="lightbox-close" data-lightbox-close>
+            닫기
+          </button>
+        </div>
+        <img
+          src="./assets/outskhole-ui-redesign.png"
+          alt="OutSkhole 캠퍼스 Q&amp;A UI 개선안 확대 이미지"
+        />
+      </div>
+    </div>
+  </body>
+</html>
